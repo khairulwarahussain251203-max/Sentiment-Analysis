@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Model artifacts
+models/*.pkl
+
+# Generated charts
+sentiment_distribution.png
+model_performance.png
+model_accuracy_comparison.png
+model_performance_comparison.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports/documents
+*.docx

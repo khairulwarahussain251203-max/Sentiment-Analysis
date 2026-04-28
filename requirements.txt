@@ -1,0 +1,11 @@
+pandas==1.5.3
+numpy==1.21.6
+plotly
+scikit-learn==1.0.2
+matplotlib==3.5.3
+seaborn==0.11.2
+tkinter
+nltk==3.7
+textblob==0.17.1
+streamlit
+flask
